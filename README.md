@@ -37,6 +37,8 @@ One launcher for the PC ports of the game. Dockside downloads a port from its of
 
 Windows 10 or 11. You need your own copy of the game.
 
+If Dockside helps you, leave it a star at the top of this page.
+
 ## Good to know
 
 - Dockside is not open source. This page has only the ready program.
@@ -68,6 +70,8 @@ Windows 10 or 11. You need your own copy of the game.
 3. اضغط **نزّل والعب**. أول مرة اختر مجلد لعبتك.
 
 يحتاج ويندوز 10 أو 11، ولازم تكون عندك نسختك من اللعبة.
+
+إذا عجبك اللانشر، حط له نجمة من فوق.
 
 ### للعلم
 
